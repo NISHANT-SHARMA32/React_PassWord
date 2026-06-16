@@ -1,0 +1,19 @@
+.first {
+  margin-top: 20px;
+}
+
+.label {
+  margin-right: 10px;
+  font-weight: 200px;
+}
+
+.div {
+  width: 50%;
+  background-color: rgb(57, 138, 28);
+  border: 1.5px solid black;
+  border-radius: 20px;
+}
+
+.input {
+  font-size: larger;
+}
